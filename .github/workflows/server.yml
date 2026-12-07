@@ -44,7 +44,7 @@ jobs:
       run: composer lint
 
     - name: Run Tests
-      run: composer test:unit
+      run: php scripts/pest-runner.php --debug server/tests
 
     - name: Generate Coverage Baseline
       run: XDEBUG_MODE=coverage composer coverage:baseline
