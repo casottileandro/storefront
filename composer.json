@@ -22,7 +22,7 @@
     ],
     "require": {
         "php": "^8.4",
-        "fleetbase/core-api": "^2.0",
+        "fleetbase/core-api": "dev-fix/secure-apn-dependencies as 2.0.6",
         "fleetbase/fleetops-api": "^0.7.0",
         "geocoder-php/google-maps-places-provider": "^1.4",
         "laravel-notification-channels/apn": "^6.5",
@@ -53,6 +53,12 @@
             "Fleetbase\\Storefront\\Tests\\": "server/tests/"
         }
     },
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/casottileandro/core-api"
+        }
+    ],
     "minimum-stability": "dev",
     "prefer-stable": true,
     "extra": {
