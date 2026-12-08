@@ -8,4 +8,8 @@
 
 ## Verificação — 7 de dezembro de 2026
 
-- A instalação no PHP 8.4, `composer audit`, lint e contrato Postman passaram. O CI PHP 47936968141 retornou falha na suíte de comércio: 13 testes falharam, principalmente por tabelas/colunas ausentes nas fixtures SQLite (`delivery_attempts`, `waypoints.order`) e por expectativas do fluxo QPay. A mudança deste PR alterou apenas as dependências e o CI; a suíte completa ainda exige investigação e correção antes de mesclar.
+- A instalação no PHP 8.4, `composer audit`, lint e contrato Postman passaram. O CI PHP 47936968141 retornou falha na suíte de comércio: 15 casos de teste falharam, principalmente por tabelas/colunas ausentes nas fixtures SQLite (`delivery_attempts`, `waypoints.order`) e por expectativas do fluxo QPay. A mudança deste PR alterou apenas as dependências e o CI; a suíte completa ainda exige investigação e correção antes de mesclar.
+
+## Correções de fixtures — 8 de dezembro de 2026
+
+- Ajustadas as fixtures SQLite de pedidos com a coluna `waypoints.order` e a relação/tabela `delivery_attempts` usada pelos recursos de pedido e pelo checkout. As suites PHP de revalidação estão em andamento; as três expectativas do QPay serão avaliadas pelos novos resultados.
