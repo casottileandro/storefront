@@ -65,6 +65,7 @@ test('the console order resource adds what a dispatcher needs; the public one do
     $payload->setRelation('customFieldValues', collect());
     $order->setRelation('customer', $customer);
     $order->setRelation('payload', $payload);
+    $order->setRelation('deliveryAttempts', collect());
     $order->setRelation('trackingStatuses', collect());
     $order->setRelation('comments', collect());
     $order->setRelation('files', collect());
