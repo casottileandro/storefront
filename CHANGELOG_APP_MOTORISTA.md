@@ -15,3 +15,7 @@
 - Ajustadas as fixtures SQLite de pedidos com a coluna `waypoints.order` e a relação/tabela `delivery_attempts` usada pelos recursos de pedido e pelo checkout. As suites PHP de revalidação estão em andamento; as três expectativas do QPay serão avaliadas pelos novos resultados.
 
 - Após as correções, a execução PHP 47957206233 ficou com apenas 3 falhas de checkout QPay. A fixture desse checkout foi complementada com `delivery_attempts`; na execução 47957389690, a suíte de testes passou e avançou para a geração da cobertura, ainda em andamento.
+
+## CI confirmado — 8 de dezembro de 2026
+
+- O PHP CI 47957389690 concluiu com sucesso após alinhar as fixtures SQLite às relações atuais; testes e cobertura passaram. O contrato Postman também passou. O PR segue em rascunho até testar APNs com credenciais reais de ambiente de teste e fechar a integração entre aplicações.
