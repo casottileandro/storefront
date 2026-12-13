@@ -115,6 +115,7 @@ test('storefront order detail resource includes checkout totals and transaction 
     $order->setRelation('customer', $customer);
     $order->setRelation('transaction', $transaction);
     $order->setRelation('payload', $payload);
+    $order->setRelation('deliveryAttempts', collect());
     $order->setRelation('trackingStatuses', collect());
     $order->setRelation('comments', collect());
     $order->setRelation('files', collect());

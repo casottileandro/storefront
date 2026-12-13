@@ -507,7 +507,7 @@ function createCheckoutBoundarySchema(): void
     $connection = Model::getConnectionResolver()->connection('mysql');
     $schema     = $connection->getSchemaBuilder();
 
-    foreach (['carts', 'gateways', 'contacts', 'service_quotes', 'integrated_vendors', 'checkouts', 'promotion_redemptions', 'networks', 'stores', 'orders'] as $table) {
+    foreach (['carts', 'gateways', 'contacts', 'service_quotes', 'integrated_vendors', 'checkouts', 'promotion_redemptions', 'networks', 'stores', 'orders', 'delivery_attempts'] as $table) {
         $schema->dropIfExists($table);
     }
 
@@ -664,6 +664,12 @@ function createCheckoutBoundarySchema(): void
         $table->string('uuid')->nullable();
         $table->string('public_id')->nullable();
         $table->timestamp('deleted_at')->nullable();
+    });
+    $schema->create('delivery_attempts', function ($table) {
+        $table->increments('id');
+        $table->string('order_uuid')->nullable();
+        $table->timestamps();
+        $table->softDeletes();
     });
 }
 
