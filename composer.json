@@ -58,6 +58,10 @@
         {
             "type": "vcs",
             "url": "https://github.com/casottileandro/core-api"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/casottileandro/countries"
         }
     ],
     "minimum-stability": "dev",
