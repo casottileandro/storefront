@@ -19,3 +19,7 @@
 ## CI confirmado — 8 de dezembro de 2026
 
 - O PHP CI 47957389690 concluiu com sucesso após alinhar as fixtures SQLite às relações atuais; testes e cobertura passaram. O contrato Postman também passou. O PR segue em rascunho até testar APNs com credenciais reais de ambiente de teste e fechar a integração entre aplicações.
+
+## Correção do Countries — 13 de dezembro de 2026
+
+- O Composer agora consulta explicitamente o fork `countries` corrigido; o primeiro CI (49060925294) detectou a ausência do repositório VCS, corrigida na revisão seguinte. A nova suíte PHP 49061122796 está em andamento; Ember e contrato Postman anteriores passaram.
